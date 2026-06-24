@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>A10 - Videos</title>
+    <link rel="stylesheet" href="Mathipor.CSS">
+</head>
+
+<body>
+
+<header>
+    🎬 A10 - Mi plataforma de videos
+</header>
+
+<div class="buscador">
+    <input type="text" id="search" placeholder="Buscar videos... 🔍">
+</div>
+
+<div class="contenedor">
+
+    <div class="video">
+        <iframe src="https://www.pornhub.com/embed/6a274291f3740" frameborder="0" width="560" height="315" scrolling="no" allowfullscreen></iframe>
+        <h3>Comatozze Siendo Fucked A Lot</h3>
+    </div>
+
+    <div class="video">
+        <iframe src="https://www.pornhub.com/embed/687db8706e90f" frameborder="0" width="560" height="315" scrolling="no" allowfullscreen></iframe> 
+        <h3>Lil Milk Anal</h3>
+    </div>
+
+    <div class="video">
+        <iframe src="https://www.pornhub.com/embed/6a258b7b6cccd" frameborder="0" width="560" height="315" scrolling="no" allowfullscreen></iframe>
+        <h3>Rosie Rider</h3>
+    </div>
+
+    <div class="video">
+        <iframe src="https://www.pornhub.com/embed/67908ab5eafd3" frameborder="0" width="560" height="315" scrolling="no" allowfullscreen></iframe>
+        <h3>Cas Summer</h3>
+    </div>
+
+    <!-- 🔥 NUEVOS 10 ESPACIOS -->
+
+    <div class="video">
+        <iframe src="https://www.pornhub.com/embed/695434f1ded2e" frameborder="0" width="560" height="315" scrolling="no" allowfullscreen></iframe>
+        <h3>Lucky Kay Love</h3>
+    </div>
+
+    <div class="video">
+        <iframe src="https://www.pornhub.com/embed/69fa3be3b2352" frameborder="0" width="560" height="315" scrolling="no" allowfullscreen></iframe>
+        <h3>Lexi Luna Chaval</h3>
+    </div>
+
+    <div class="video">
+        <iframe src="https://www.pornhub.com/embed/ph638a920903985" frameborder="0" width="560" height="315" scrolling="no" allowfullscreen></iframe>
+        <h3>Mencion Honorifica Pamsnusnu</h3>
+    </div>
+
+</div>
+
+<script>
+const search = document.getElementById("search");
+const videos = document.querySelectorAll(".video");
+
+search.addEventListener("input", () => {
+    const value = search.value.toLowerCase();
+
+    videos.forEach(video => {
+        const title = video.querySelector("h3").innerText.toLowerCase();
+
+        if (title.includes(value)) {
+            video.style.display = "block";
+        } else {
+            video.style.display = "none";
+        }
+    });
+});
+</script>
+
+<footer> <br>
+NO SABIA QUE TITULOS PONER BTW
+</footer>
+
+</body>
+</html>
